@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorkforceLab: People Analytics Boot Camp</title>
+  <meta name="description" content="A project-based people analytics boot camp: point-in-time HR data, turnover and retention, workforce planning, compensation and pay equity, performance and engagement, recruiting analytics and self-service dashboards, built on synthetic data.">
+  <meta name="theme-color" content="#EEEBE7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='6' fill='%231E1B24'/%3E%3Ccircle cx='11' cy='12' r='3.2' fill='%23F4A259'/%3E%3Ccircle cx='21' cy='12' r='3.2' fill='%23F4A259'/%3E%3Crect x='6.5' y='18' width='9' height='7' rx='3' fill='%23F4A259'/%3E%3Crect x='16.5' y='18' width='9' height='7' rx='3' fill='%23F4A259'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Literata:opsz,wght@7..72,400;7..72,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#/">WorkforceLab</a>
+      <nav aria-label="Main">
+        <a href="#/" data-nav="today">Today</a>
+        <a href="#/course" data-nav="course">Course</a>
+        <a href="#/tracker" data-nav="tracker">Tracker</a>
+        <a href="#/docs" data-nav="docs">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="side" id="side" aria-label="Course outline"></aside>
+    <main id="main" tabindex="-1">
+      <p class="loading">Loading the course…</p>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>Independent learning project. Fernwood Health and all of its people, roles and records are fictional. Synthetic data only; nothing here comes from any employer, employee or candidate.</p>
+  </footer>
+
+  <script src="vendor/marked.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

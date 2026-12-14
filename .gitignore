@@ -1,0 +1,22 @@
+# data: rebuilt with  py -m people_data ; never commit HR extracts, even synthetic ones
+data/
+*.db
+*.db-journal
+*.csv
+!diagnostic/**/*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local settings and secrets
+.env
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

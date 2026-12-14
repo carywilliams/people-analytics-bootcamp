@@ -1,0 +1,218 @@
+{
+ "updated": "2026-12-13",
+ "rule": "Levels change only after a review where you show the skill: code you wrote, tests passing, a bug you found and explained, or hard questions answered without notes. Finishing a lesson doesn't move a level.",
+ "scale": [
+  {
+   "level": 0,
+   "name": "Not yet",
+   "means": "Can't yet explain what it is."
+  },
+  {
+   "level": 1,
+   "name": "Aware",
+   "means": "Can explain what it is and why teams use it."
+  },
+  {
+   "level": 2,
+   "name": "Guided",
+   "means": "Can follow a worked example and make small changes."
+  },
+  {
+   "level": 3,
+   "name": "Implements with guidance",
+   "means": "Builds it using docs and a spec; tests pass."
+  },
+  {
+   "level": 4,
+   "name": "Independent",
+   "means": "Builds it without help and answers hard interview questions about it."
+  },
+  {
+   "level": 5,
+   "name": "Expert-ready",
+   "means": "Troubleshoots, optimizes and defends the trade-offs under pressure."
+  }
+ ],
+ "skills": [
+  {
+   "id": "metrics",
+   "name": "HR metrics and definitions",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), every later project",
+   "next": "Lesson 4, Task 4.1"
+  },
+  {
+   "id": "pit",
+   "name": "Point-in-time (effective-dated) logic",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), every later project",
+   "next": "Lesson 4, Task 4.1"
+  },
+  {
+   "id": "sql",
+   "name": "SQL for HR analytics",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), P0 diagnostic, every later project",
+   "next": "Diagnostic lab, Task 2.2"
+  },
+  {
+   "id": "pandas",
+   "name": "Python (pandas) for analysis",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), P0 diagnostic, every later project",
+   "next": "Diagnostic lab, Task 2.1"
+  },
+  {
+   "id": "attrition",
+   "name": "Attrition and retention analysis",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1, P2 (taught), P5, P6, P7",
+   "next": "Lesson 6"
+  },
+  {
+   "id": "privacy",
+   "name": "Confidentiality, access and small-group suppression",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P0, P1 (taught), P2, P4, P5, P7",
+   "next": "Lesson 3, Task 3.1"
+  },
+  {
+   "id": "quality",
+   "name": "Data quality and joining HR sources",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1, P6 (taught), every later project",
+   "next": "Lesson 7"
+  },
+  {
+   "id": "story",
+   "name": "Storytelling for leadership",
+   "priority": "Must",
+   "target": 4,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), every later project",
+   "next": "Lesson 9"
+  },
+  {
+   "id": "planning",
+   "name": "Workforce planning and headcount vs budget",
+   "priority": "Must",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P3 (taught), P7, Capstone",
+   "next": "Project 3"
+  },
+  {
+   "id": "comp",
+   "name": "Compensation analytics",
+   "priority": "Must",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P4 (taught), P2, Capstone",
+   "next": "Project 4"
+  },
+  {
+   "id": "bi",
+   "name": "Dashboards and self-service BI",
+   "priority": "Must",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P7 (taught), Capstone",
+   "next": "Project 7"
+  },
+  {
+   "id": "equity",
+   "name": "Pay equity analysis",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P4 (taught), Capstone",
+   "next": "Project 4"
+  },
+  {
+   "id": "performance",
+   "name": "Performance analytics",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P5 (taught), P2, P4",
+   "next": "Project 5"
+  },
+  {
+   "id": "survey",
+   "name": "Engagement survey analytics",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P5 (taught), P7",
+   "next": "Project 5"
+  },
+  {
+   "id": "recruiting",
+   "name": "Recruiting analytics",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P6 (taught), P2, P3, P7",
+   "next": "Project 6"
+  },
+  {
+   "id": "automation",
+   "name": "Reporting automation",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P7 (taught), Capstone",
+   "next": "Project 7"
+  },
+  {
+   "id": "stats",
+   "name": "Statistics for people data",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1, P2 (taught), P4, P5",
+   "next": "Lesson 8"
+  },
+  {
+   "id": "intake",
+   "name": "Stakeholder intake and metric definitions",
+   "priority": "Should",
+   "target": 3,
+   "assessed": null,
+   "evidence": "",
+   "projects": "P1 (taught), P3, P7",
+   "next": "Lesson 4, Task 4.1 question 8"
+  }
+ ]
+}

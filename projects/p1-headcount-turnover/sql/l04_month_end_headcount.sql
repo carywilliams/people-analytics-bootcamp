@@ -1,0 +1,13 @@
+-- Task 4.3 (independent): month-end headcount by department, January to November 2026.
+--
+-- Write the whole query yourself. Requirements:
+--   * one row per month end and department: columns month_end, department, headcount
+--   * month ends are the last calendar day: 2026-01-31, 2026-02-28, ... 2026-11-30
+--     (hint: WITH RECURSIVE, and SQLite's date(value, '+1 day', '+1 month', '-1 day'))
+--   * same headcount rule as Task 4.2
+--   * clean department names: trim spaces, and map the legacy names
+--       'Pt Support' -> 'Patient Support', 'Data and Analytics' -> 'Data & Analytics', 'Ad sales' -> 'Ad Sales'
+--   * order by month_end, then department
+--
+-- Check it:  py sql/check_sql.py l04_month_end_headcount
+

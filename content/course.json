@@ -1,0 +1,460 @@
+{
+ "title": "WorkforceLab",
+ "updated": "2026-12-13",
+ "currentTask": "4.1",
+ "statusHelp": {
+  "reviewed": "Done and reviewed in a session",
+  "current": "Do this one next",
+  "open": "Available now",
+  "locked": "Unlocks after the task before it is reviewed"
+ },
+ "phases": [
+  {
+   "id": 0,
+   "title": "Foundations and diagnostic",
+   "goal": "A working setup, evidence of where you are, and rules for AI tools with people data.",
+   "concepts": [
+    "Virtual environments",
+    "Synthetic HR data",
+    "Data fingerprint",
+    "Diagnostic lab",
+    "AI and privacy"
+   ],
+   "deliverable": "Setup tests passing, diagnostic results, your AI-use rules.",
+   "demo": null,
+   "lessons": [
+    {
+     "id": "01",
+     "title": "Set up your workspace",
+     "file": "content/lessons/lesson-01.md",
+     "tasks": [
+      {
+       "id": "1.1",
+       "title": "Check your tools",
+       "where": "computer",
+       "status": "open"
+      },
+      {
+       "id": "1.2",
+       "title": "Clone, create a virtual environment, install",
+       "where": "computer",
+       "status": "open"
+      },
+      {
+       "id": "1.3",
+       "title": "Generate the data and check the fingerprint",
+       "where": "computer",
+       "status": "open"
+      },
+      {
+       "id": "1.4",
+       "title": "Run the setup tests",
+       "where": "computer",
+       "status": "open"
+      }
+     ]
+    },
+    {
+     "id": "02",
+     "title": "Diagnostic lab",
+     "file": "content/lessons/lesson-02.md",
+     "tasks": [
+      {
+       "id": "2.1",
+       "title": "Python half (60 minutes, no AI)",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "2.2",
+       "title": "SQL half (60 minutes, no AI)",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "2.3",
+       "title": "Read and explain",
+       "where": "anywhere",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "03",
+     "title": "AI tools and people data",
+     "file": "content/lessons/lesson-03.md",
+     "tasks": [
+      {
+       "id": "3.1",
+       "title": "Write your own rules",
+       "where": "anywhere",
+       "status": "open"
+      },
+      {
+       "id": "3.2",
+       "title": "Catch the mistakes",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "3.3",
+       "title": "The checkpoint routine",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "title": "Headcount and turnover, done right",
+   "goal": "Trustworthy headcount, turnover and retention from effective-dated HR data.",
+   "concepts": [
+    "Effective dating",
+    "Headcount vs FTE",
+    "Average headcount",
+    "TTM turnover",
+    "Regretted exits",
+    "Cohort retention",
+    "Data quality",
+    "Suppression",
+    "Intervals"
+   ],
+   "deliverable": "Tested code, a one-page brief, a definitions sheet and an interview round.",
+   "demo": "Portfolio piece",
+   "lessons": [
+    {
+     "id": "04",
+     "title": "HR data, point-in-time logic and headcount",
+     "file": "content/lessons/lesson-04.md",
+     "tasks": [
+      {
+       "id": "4.1",
+       "title": "Work it by hand",
+       "where": "anywhere",
+       "status": "current"
+      },
+      {
+       "id": "4.2",
+       "title": "Headcount on a date in SQL (guided)",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "4.3",
+       "title": "Month-end headcount by department (independent)",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "05",
+     "title": "Point-in-time logic in pandas",
+     "file": "content/lessons/lesson-05.md",
+     "tasks": [
+      {
+       "id": "5.1",
+       "title": "Implement with_end_dates",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "5.2",
+       "title": "Implement snapshot",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "5.3",
+       "title": "Implement headcount",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "06",
+     "title": "Turnover and retention",
+     "file": "content/lessons/lesson-06.md",
+     "tasks": [
+      {
+       "id": "6.1",
+       "title": "Implement separations",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "6.2",
+       "title": "Implement monthly_turnover",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "6.3",
+       "title": "Implement cohort_retention",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "07",
+     "title": "Data quality in HR extracts",
+     "file": "content/lessons/lesson-07.md",
+     "tasks": [
+      {
+       "id": "7.1",
+       "title": "Implement find_issues",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "7.2",
+       "title": "Bug hunt: the headcount helper",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "7.3",
+       "title": "Bug hunt: the turnover helpers",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "08",
+     "title": "Comparing groups fairly",
+     "file": "content/lessons/lesson-08.md",
+     "tasks": [
+      {
+       "id": "8.1",
+       "title": "Implement turnover_by",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "8.2",
+       "title": "Managers",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "8.3",
+       "title": "Levels and tenure",
+       "where": "computer",
+       "status": "locked"
+      }
+     ]
+    },
+    {
+     "id": "09",
+     "title": "Communicate and defend Project 1",
+     "file": "content/lessons/lesson-09.md",
+     "tasks": [
+      {
+       "id": "9.1",
+       "title": "Write the brief",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "9.2",
+       "title": "Definitions and README",
+       "where": "computer",
+       "status": "locked"
+      },
+      {
+       "id": "9.3",
+       "title": "Project 1 interview",
+       "where": "anywhere",
+       "status": "locked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Attrition and retention deep dive",
+   "goal": "Explain why people leave and what to do about it.",
+   "concepts": [
+    "Retention curves",
+    "Early attrition",
+    "Pay position",
+    "Manager effects",
+    "Hiring source",
+    "Survival model"
+   ],
+   "deliverable": "Driver analysis and a recommendations memo.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 3,
+   "title": "Workforce planning and headcount vs budget",
+   "goal": "Reconcile Finance's plan with HR's actuals and forecast year end.",
+   "concepts": [
+    "Plan vs actual",
+    "Open roles",
+    "Fully loaded cost",
+    "Scenarios",
+    "Spreadsheet models"
+   ],
+   "deliverable": "A planning model Finance can audit, and a variance note.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 4,
+   "title": "Compensation analytics and pay equity",
+   "goal": "Prepare the merit cycle and test pay equity honestly.",
+   "concepts": [
+    "Pay ranges",
+    "Compa-ratio",
+    "Range penetration",
+    "Merit matrix",
+    "Regression with controls"
+   ],
+   "deliverable": "Merit model and a pay equity read-out.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 5,
+   "title": "Performance and engagement",
+   "goal": "Read ratings and survey results without fooling yourself or exposing anyone.",
+   "concepts": [
+    "Calibration",
+    "9-box",
+    "Favorability",
+    "eNPS",
+    "Driver analysis",
+    "Comment privacy"
+   ],
+   "deliverable": "Calibration findings and a survey read-out.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 6,
+   "title": "Recruiting analytics",
+   "goal": "Find where hiring slows down and which sources produce hires who stay.",
+   "concepts": [
+    "Time to fill",
+    "Funnel conversion",
+    "Offer acceptance",
+    "Source quality",
+    "Recruiter load"
+   ],
+   "deliverable": "A Talent Acquisition read-out.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 7,
+   "title": "Self-service dashboard and automated reporting",
+   "goal": "Stop the one-off requests and the two-day monthly pack.",
+   "concepts": [
+    "Power BI model",
+    "Measures",
+    "Row-level security",
+    "Suppression in measures",
+    "Automated pack"
+   ],
+   "deliverable": "A secured dashboard and a one-command monthly pack.",
+   "demo": null,
+   "lessons": []
+  },
+  {
+   "id": 8,
+   "title": "Capstone and defense",
+   "goal": "Show it all working and defend it.",
+   "concepts": [
+    "End-to-end run",
+    "Executive narrative",
+    "5-minute walkthrough",
+    "Mock defense"
+   ],
+   "deliverable": "Recorded defense and a finished repo.",
+   "demo": null,
+   "lessons": []
+  }
+ ],
+ "docs": [
+  {
+   "id": "roadmap",
+   "title": "Roadmap",
+   "file": "content/docs/roadmap.md",
+   "about": "Learning sequence, three versions with hours, and the interview-focused schedule."
+  },
+  {
+   "id": "projects",
+   "title": "Projects",
+   "file": "content/docs/projects.md",
+   "about": "All eight projects and the capstone: problem, build, skills, what's simulated."
+  },
+  {
+   "id": "coverage",
+   "title": "Coverage matrix",
+   "file": "content/docs/coverage.md",
+   "about": "Every skill mapped to where it's taught and applied; essential vs optional practices."
+  },
+  {
+   "id": "definitions",
+   "title": "Metric definitions",
+   "file": "content/docs/definitions.md",
+   "about": "Headcount, turnover, retention, recruiting, pay and survey metrics, defined once."
+  },
+  {
+   "id": "diagnostic",
+   "title": "Diagnostic",
+   "file": "content/docs/diagnostic.md",
+   "about": "How the diagnostic lab works and what each result changes."
+  },
+  {
+   "id": "stack",
+   "title": "Tech stack and setup",
+   "file": "content/docs/stack.md",
+   "about": "Free tools, the tools on the posting and how they're covered, pandas vs R, setup per project."
+  },
+  {
+   "id": "done",
+   "title": "Definitions of done",
+   "file": "content/docs/done.md",
+   "about": "The mastery scale and what finished means for a project and the boot camp."
+  },
+  {
+   "id": "security",
+   "title": "Confidentiality and data handling",
+   "file": "content/docs/security.md",
+   "about": "Handling people data, small groups, access, AI tools."
+  },
+  {
+   "id": "ai-coding",
+   "title": "AI tool rules",
+   "file": "content/docs/ai-coding.md",
+   "about": "How AI tools are used here, and the failure patterns in HR analysis."
+  },
+  {
+   "id": "interview",
+   "title": "Interview guide",
+   "file": "content/docs/interview.md",
+   "about": "Truthful framing, bridges to real experience, templates and a skeptical question bank."
+  },
+  {
+   "id": "notebooklm",
+   "title": "Studying with NotebookLM",
+   "file": "content/docs/notebooklm.md",
+   "about": "Source files, audio overview prompts, flashcards and quizzes."
+  },
+  {
+   "id": "log",
+   "title": "Learning log",
+   "file": "content/docs/learning-log.md",
+   "about": "The template for your session log, and why it matters."
+  }
+ ]
+}
